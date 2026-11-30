@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lingo Compass – Học tiếng Anh từ A1 đến IELTS 7.0</title>
+<style>
+:root{--blue:#1f3bb3;--ink:#16213e;--red:#e8202a;--bg:#fff;--soft:#eef1fb;--pill:#f1f3f9;--text:#2b3350;--card:#fff;--line:#e3e7f3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10142a;--soft:#171c38;--pill:#1d2342;--text:#dfe4f7;--card:#1a2040;--line:#2a3158;--ink:#e8ecff}}
+:root[data-theme="dark"]{--bg:#10142a;--soft:#171c38;--pill:#1d2342;--text:#dfe4f7;--card:#1a2040;--line:#2a3158;--ink:#e8ecff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Be Vietnam Pro",Inter,Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+.top{background:var(--blue);color:#fff}
+.top .in{max-width:1280px;margin:auto;display:flex;align-items:center;gap:28px;padding:12px 24px}
+.brand-top{font-weight:800;letter-spacing:.5px;font-size:20px;margin-right:auto}
+.top nav{display:flex;gap:30px;flex-wrap:wrap}
+.top nav a{font-size:13px;font-weight:700;text-transform:uppercase;opacity:.95}
+.top nav a:hover{text-decoration:underline}
+.soc{display:flex;gap:8px;align-items:center}
+.soc i{width:30px;height:30px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:12px}
+.main{background:var(--bg);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+.main .in{max-width:1280px;margin:auto;display:flex;align-items:center;gap:14px;padding:12px 24px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:14px}
+.logo b{font-size:34px;font-weight:900;font-style:italic;color:var(--blue);line-height:1}
+.logo span{background:var(--red);color:#fff;font-weight:700;font-size:12px;padding:3px 8px;line-height:1.35}
+.menu{display:flex;gap:10px;align-items:center;flex:1;flex-wrap:wrap}
+.menu>.it{position:relative}
+.menu>.it>a{display:flex;align-items:center;gap:6px;padding:12px 20px;background:var(--pill);border-radius:999px;color:var(--blue);font-weight:700;font-size:16px}
+:root[data-theme="dark"] .menu>.it>a{color:#9db0ff}
+.menu>.it>a:hover{background:var(--blue);color:#fff}
+.caret{border:5px solid transparent;border-top-color:currentColor;border-bottom:0}
+.dd{display:none;position:absolute;top:100%;left:0;min-width:230px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 12px 30px rgba(20,30,80,.18)}
+.it:hover .dd,.it:focus-within .dd{display:block}
+.dd a{display:block;padding:10px 12px;border-radius:8px;font-size:14px}
+.dd a:hover{background:var(--soft)}
+.cta{display:flex;align-items:center;gap:8px;background:var(--red);color:#fff;font-weight:800;padding:12px 22px;border-radius:999px;border:3px solid #fff;outline:1px solid var(--red);cursor:pointer;font-size:16px}
+.burger{display:none;background:var(--pill);border:0;border-radius:10px;padding:10px 12px;font-size:20px;color:var(--blue);margin-left:auto}
+.hero{background:linear-gradient(135deg,var(--blue),#3b5bdb);color:#fff}
+.hero .in{max-width:1280px;margin:auto;padding:70px 24px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:46px;line-height:1.15;margin:0 0 16px}
+.hero p{font-size:18px;opacity:.92;max-width:520px}
+.btn{display:inline-block;margin-top:10px;padding:14px 26px;border-radius:999px;font-weight:700;background:#fff;color:var(--blue)}
+.btn.r{background:var(--red);color:#fff;margin-left:8px}
+.lvl{background:rgba(255,255,255,.14);border-radius:22px;padding:24px}
+.lvl h3{margin:0 0 14px}
+.bar{display:flex;gap:8px;flex-wrap:wrap}
+.bar span{background:#fff;color:var(--blue);font-weight:800;border-radius:12px;padding:10px 16px;cursor:pointer;transition:.15s}
+.bar span:hover{transform:translateY(-2px)}
+.bar span.act{background:var(--red);color:#fff}
+#lp{margin-top:16px;background:var(--card);color:var(--text);border-radius:16px;padding:18px 20px;font-size:14px;line-height:1.55}
+#lp ul{margin:8px 0 12px;padding-left:20px}
+#lp .lpt{font-weight:800;font-size:17px;color:var(--ink)}
+#lp .lpb{display:inline-block;background:var(--red);color:#fff;font-weight:700;border-radius:999px;padding:9px 18px}
+.cbtn{margin-top:12px;border:0;border-radius:999px;padding:8px 14px;font-weight:700;font-size:13px;cursor:pointer;background:var(--pill);color:var(--ink);font-family:inherit}
+.cbtn:hover{background:var(--blue);color:#fff}
+.card.sel{border-color:var(--red);box-shadow:0 6px 20px rgba(232,32,42,.12)}
+
+/* ===== PHẦN TÀI LIỆU & BÀI TẬP TRẮC NGHIỆM ===== */
+#rp{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+#rp .rt{font-size:21px;font-weight:800;color:var(--ink);margin-bottom:16px}
+#rp .subt{font-size:16px;font-weight:700;color:var(--blue);margin:18px 0 10px;display:flex;align-items:center;gap:6px}
+:root[data-theme="dark"] #rp .subt{color:#9db0ff}
+#rp .ri{display:flex;align-items:center;gap:10px;padding:11px 14px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;background:var(--bg)}
+#rp .ri a{flex:1;font-weight:600;color:var(--ink);word-break:break-word}
+#rp .ri a:hover{text-decoration:underline;color:var(--blue)}
+#rp .rx{border:0;background:var(--pill);border-radius:8px;cursor:pointer;padding:4px 8px;color:var(--ink)}
+#rp .add{display:grid;gap:8px;margin-top:14px;grid-template-columns:1fr 1fr auto}
+#rp input{padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-family:inherit}
+#rp .rb{border:0;border-radius:999px;background:var(--red);color:#fff;font-weight:700;padding:10px 18px;cursor:pointer;font-family:inherit}
+#rp .rb.sec{background:var(--pill);color:var(--ink);margin-left:8px}
+#rp .hint,#rp .empty{font-size:13px;opacity:.8;margin-top:8px}
+
+/* Giao diện câu hỏi trắc nghiệm */
+.qbox{border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px;background:var(--soft)}
+.qq{font-weight:700;color:var(--ink);margin-bottom:10px;font-size:15px}
+.qopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.qopt{text-align:left;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font-family:inherit;font-size:14px;cursor:pointer;transition:.15s}
+.qopt:hover{border-color:var(--blue)}
+.qopt.picked{border-color:var(--blue);background:var(--blue);color:#fff;font-weight:600}
+.qopt.ok{border-color:#16a34a;background:#dcfce7;color:#14532d;font-weight:700}
+.qopt.bad{border-color:#dc2626;background:#fee2e2;color:#7f1d1d;font-weight:700}
+.qexp{margin-top:8px;font-size:13px;color:var(--ink);background:var(--card);padding:8px 12px;border-radius:8px;border-left:3px solid #16a34a}
+.qscore{margin-top:12px;font-weight:800;font-size:16px;color:var(--blue)}
+.qadd{margin-top:14px;padding:16px;border:1.5px dashed var(--blue);border-radius:14px;background:var(--bg);display:grid;gap:8px}
+.qadd-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.qadd-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.qadd select{padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-family:inherit}
+@media(max-width:700px){.qadd-grid{grid-template-columns:1fr}}
+:root[data-theme="dark"] .qscore{color:#9db0ff}
+
+@media(max-width:700px){#rp .add{grid-template-columns:1fr}}
+section{max-width:1280px;margin:auto;padding:56px 24px}
+h2{color:var(--ink);font-size:32px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h4{margin:6px 0;color:var(--ink);font-size:18px}
+.card .ic{font-size:30px}
+.card p{margin:0;font-size:14px;line-height:1.5}
+footer{background:var(--blue);color:#fff;text-align:center;padding:26px;font-size:14px}
+#tb{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:92vw}
+#tb button{border:0;border-radius:999px;padding:11px 16px;font-weight:700;font-size:14px;cursor:pointer;background:var(--ink);color:var(--bg);box-shadow:0 6px 18px rgba(20,30,80,.3)}
+#tb button.on{background:var(--red);color:#fff}
+body.editing [contenteditable]{outline:2px dashed #f5a623;outline-offset:2px;cursor:text}
+#msg{font-size:14px;min-height:20px;color:var(--blue)}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fgrp{display:flex;flex-direction:column;gap:6px}
+.fgrp.full{grid-column:1 / -1}
+.fgrp label{font-weight:700;font-size:14px;color:var(--ink)}
+.fgrp input,.fgrp select,.fgrp textarea{padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-family:inherit;font-size:14px;width:100%}
+.fgrp textarea{min-height:92px;resize:vertical}
+@media(max-width:640px){.fgrid{grid-template-columns:1fr}}
+@media(max-width:1100px){.top nav{display:none}.burger{display:block}.menu{display:none;width:100%;order:5}.menu.open{display:flex}.main .in{flex-wrap:wrap}.cta{order:4}.hero .in{grid-template-columns:1fr}.hero h1{font-size:34px}.dd{position:static;display:block;box-shadow:none;border:0}}
+</style>
+</head>
+<body>
+<div class="top"><div class="in">
+  <div class="brand-top">LINGO·COMPASS</div>
+  <nav>
+    <a href="#">Thành tích học viên</a><a href="#">Trung tâm</a><a href="#">Blog</a>
+    <a href="#">Góc học tập</a><a href="#">Giáo viên</a><a href="#">Phương pháp học</a>
+  </nav>
+  <div class="soc"><i>f</i><i>▶</i><i>Z</i><i>♪</i><i>⌕</i></div>
+</div></div>
+
+<header class="main"><div class="in">
+  <a class="logo" href="#"><b>Lingo</b><span>Anh văn<br>cho mọi cấp độ</span></a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('m').classList.toggle('open')">☰</button>
+  <nav class="menu" id="m">
+    <div class="it"><a href="#">Tiếng Anh Mẫu Giáo</a></div>
+    <div class="it"><a href="#">Tiếng Anh Tiểu Học</a></div>
+    <div class="it"><a href="#">Tiếng Anh THCS</a></div>
+    <div class="it"><a href="#">Tiếng Anh Người Lớn <i class="caret"></i></a>
+      <div class="dd"><a href="#">Giao tiếp A1 – A2</a><a href="#">Giao tiếp B1 – B2</a><a href="#">Tiếng Anh công sở</a></div></div>
+    <div class="it"><a href="#">IELTS <i class="caret"></i></a>
+      <div class="dd"><a href="#">IELTS Foundation (3.5 – 5.0)</a><a href="#">IELTS 5.5 – 6.5</a><a href="#">IELTS 7.0+</a><a href="#">Thi thử IELTS</a></div></div>
+    <div class="it"><a href="#">Giới Thiệu <i class="caret"></i></a>
+      <div class="dd"><a href="#">Về chúng tôi</a><a href="#">Đội ngũ giáo viên</a><a href="#">Liên hệ</a></div></div>
+  </nav>
+  <a class="cta" href="#contact">☎ TƯ VẤN NGAY</a>
+</div></header>
+
+<div class="hero"><div class="in">
+  <div>
+    <h1>Học tiếng Anh bài bản từ A1 đến IELTS 7.0</h1>
+    <p>Lộ trình cá nhân hóa, bài học tương tác, giáo viên đồng hành và thi thử chuẩn quốc tế.</p>
+    <a class="btn" href="#">Test trình độ miễn phí</a><a class="btn r" href="#contact">Nhận tư vấn</a>
+  </div>
+  <div class="lvl"><h3>Lộ trình của bạn</h3>
+    <div class="bar"><span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>IELTS 6.0</span><span>IELTS 7.0</span></div></div>
+</div></div>
+
+<section>
+  <h2>Chương trình học</h2>
+  <div class="grid">
+    <div class="card"><div class="ic">🧒</div><h4>Mẫu giáo</h4><p>Làm quen tiếng Anh qua bài hát, trò chơi và hoạt động vận động.</p></div>
+    <div class="card"><div class="ic">🎒</div><h4>Tiểu học</h4><p>Phát triển nghe – nói, nền tảng từ vựng và phát âm chuẩn.</p></div>
+    <div class="card"><div class="ic">📘</div><h4>THCS</h4><p>Củng cố ngữ pháp, kỹ năng đọc viết, chuẩn bị chứng chỉ Cambridge.</p></div>
+    <div class="card"><div class="ic">💼</div><h4>Người lớn</h4><p>Giao tiếp và tiếng Anh công sở, lịch học linh hoạt.</p></div>
+    <div class="card"><div class="ic">🎯</div><h4>IELTS</h4><p>Lộ trình từ 3.5 đến 7.0 với chấm chữa Writing/Speaking chi tiết.</p></div>
+  </div>
+</section>
+
+<section id="contact" style="background:var(--soft);max-width:none">
+  <div style="max-width:1280px;margin:auto">
+    <h2>Đăng ký tư vấn</h2>
+    <div class="card" style="max-width:760px;display:grid;gap:16px">
+      <div class="fgrid">
+        <div class="fgrp">
+          <label for="fn">Họ và tên *</label>
+          <input id="fn" placeholder="Tên của bạn">
+        </div>
+        <div class="fgrp">
+          <label for="em">Email *</label>
+          <input id="em" type="email" placeholder="name@example.com">
+        </div>
+        <div class="fgrp">
+          <label for="ph">Số điện thoại (không bắt buộc)</label>
+          <input id="ph" type="tel" placeholder="Số điện thoại">
+        </div>
+        <div class="fgrp">
+          <label for="pg">Chương trình quan tâm</label>
+          <select id="pg">
+            <option value="General English A1–B2">General English A1–B2</option>
+            <option value="Tiếng Anh Mẫu giáo">Tiếng Anh Mẫu giáo</option>
+            <option value="Tiếng Anh Tiểu học">Tiếng Anh Tiểu học</option>
+            <option value="Tiếng Anh THCS - THPT">Tiếng Anh THCS - THPT</option>
+            <option value="Tiếng Anh Người lớn & Công sở">Tiếng Anh Người lớn &amp; Công sở</option>
+            <option value="IELTS Foundation (3.5 – 5.0)">IELTS Foundation (3.5 – 5.0)</option>
+            <option value="IELTS Intensive (5.5 – 7.0+)">IELTS Intensive (5.5 – 7.0+)</option>
+          </select>
+        </div>
+        <div class="fgrp full">
+          <label for="gl">Mục tiêu học tập</label>
+          <textarea id="gl" placeholder="Ví dụ: cải thiện giao tiếp, củng cố nền tảng, mục tiêu IELTS..."></textarea>
+        </div>
+      </div>
+      <button id="send" class="cta" style="justify-content:center">Gửi thông tin</button>
+      <div id="msg"></div>
+    </div>
+  </div>
+</section>
+<footer>© 2026 Lingo Compass · Học tiếng Anh từ A1 đến IELTS 7.0</footer>
+<div id="tb" hidden>
+  <button id="bEdit">✏️ Chỉnh sửa nội dung</button>
+  <button id="bTestGas" hidden>🔌 Test Google Sheet</button>
+  <button id="bSave" hidden>💾 Lưu</button>
+  <button id="bReset" hidden>↺ Khôi phục gốc</button>
+  <button id="bDl" hidden>⬇ Tải file HTML</button>
+</div>
+
+<!-- ===== DỮ LIỆU MẪU TÀI LIỆU & BÀI TẬP CHO 5 CHƯƠNG TRÌNH HỌC ===== -->
+<script type="application/json" id="resdata">
+{
+  "0": {
+    "docs": [
+      {"t": "Bài hát bảng chữ cái ABC & Phát âm vui nhộn (Video)", "u": "https://www.youtube.com/watch?v=75p-N9YKqNo"},
+      {"t": "Bộ Flashcard 50 từ vựng Màu sắc & Con vật (PDF)", "u": "https://learnenglishkids.britishcouncil.org/print-make/flashcards"}
+    ],
+    "quiz": [
+      {"q": "1. Quả táo trong tiếng Anh là gì?", "o": ["Banana", "Apple", "Orange", "Cat"], "a": 1, "e": "Apple nghĩa là quả táo."},
+      {"q": "2. Con mèo kêu 'Meow', tiếng Anh gọi là gì?", "o": ["Dog", "Bird", "Cat", "Fish"], "a": 2, "e": "Cat nghĩa là con mèo."}
+    ]
+  },
+  "1": {
+    "docs": [
+      {"t": "Ngữ pháp cơ bản: Động từ To-be (Am / Is / Are)", "u": "https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-practice"},
+      {"t": "Truyện ngắn tiếng Anh có hình minh họa cho bé", "u": "https://learnenglishkids.britishcouncil.org/listen-watch/short-stories"}
+    ],
+    "quiz": [
+      {"q": "1. Chọn từ đúng điền vào chỗ trống: She ___ a student.", "o": ["am", "is", "are", "be"], "a": 1, "e": "Chủ ngữ số ít 'She' đi với động từ to-be 'is'."},
+      {"q": "2. Từ nào chỉ ngày thứ Hai trong tuần?", "o": ["Sunday", "Friday", "Monday", "Saturday"], "a": 2, "e": "Monday là thứ Hai."}
+    ]
+  },
+  "2": {
+    "docs": [
+      {"t": "Tổng hợp 12 thì trong tiếng Anh & Dấu hiệu nhận biết", "u": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference"},
+      {"t": "Đề luyện tập chứng chỉ Cambridge KET / PET mẫu", "u": "https://www.cambridgeenglish.org/exams-and-tests/key/preparation/"}
+    ],
+    "quiz": [
+      {"q": "1. Chia động từ: They ___ football in the park every afternoon.", "o": ["plays", "playing", "play", "played"], "a": 2, "e": "'Every afternoon' là dấu hiệu thì hiện tại đơn, chủ ngữ 'They' dùng động từ nguyên mẫu 'play'."},
+      {"q": "2. Chọn từ đồng nghĩa với 'enormous':", "o": ["Tiny", "Huge", "Quiet", "Fast"], "a": 1, "e": "Enormous và Huge đều có nghĩa là khổng lồ, rất lớn."}
+    ]
+  },
+  "3": {
+    "docs": [
+      {"t": "100 mẫu câu giao tiếp công sở & Viết Email chuyên nghiệp", "u": "https://learnenglish.britishcouncil.org/business-english"},
+      {"t": "Luyện nghe tiếng Anh giao tiếp thực tế (Podcast)", "u": "https://learnenglish.britishcouncil.org/skills/listening"}
+    ],
+    "quiz": [
+      {"q": "1. Câu mở đầu Email trang trọng khi chưa biết rõ tên người nhận:", "o": ["Hey buddy,", "Dear Sir or Madam,", "What's up,", "Hi there,"], "a": 1, "e": "'Dear Sir or Madam,' là cách chào chuẩn mực trong thư tín công việc."},
+      {"q": "2. Cụm từ 'reschedule a meeting' có nghĩa là gì?", "o": ["Hủy cuộc họp", "Dời lịch họp sang giờ khác", "Bắt đầu cuộc họp", "Ghi chép biên bản họp"], "a": 1, "e": "Reschedule nghĩa là sắp xếp lại thời gian / dời lịch."}
+    ]
+  },
+  "4": {
+    "docs": [
+      {"t": "Cấu trúc bài thi IELTS & Thang điểm 4 kỹ năng", "u": "https://ielts.org/take-a-test/preparation-resources"},
+      {"t": "Từ vựng Academic Task 1 & Task 2 band 7.0+", "u": "https://learnenglish.britishcouncil.org/skills/writing"}
+    ],
+    "quiz": [
+      {"q": "1. Từ nối nào phù hợp để mở đầu đoạn văn nêu ý kiến trái chiều trong IELTS Writing Task 2?", "o": ["On the other hand,", "For instance,", "In addition,", "As a result,"], "a": 0, "e": "'On the other hand,' dùng để giới thiệu mặt đối lập hoặc quan điểm trái chiều."},
+      {"q": "2. Trong IELTS Reading, kỹ năng đọc lướt để nắm ý chính toàn bài gọi là gì?", "o": ["Scanning", "Skimming", "Paraphrasing", "Proofreading"], "a": 1, "e": "Skimming là đọc lướt lấy ý chính; Scanning là đọc quét tìm từ khóa/số liệu cụ thể."}
+    ]
+  }
+}
+</script>
+
+<script>
+(function(){
+  var SEL='h1,h2,h3,h4,p,.top nav a,.brand-top,.logo b,.logo span,.menu>.it>a,.dd a,.btn,.bar span,.card .ic,footer,.cta:not(#send)';
+  var KEY='lingo-content-v1', LEADS='lingo-leads-v1';
+  /* ===== CẤU HÌNH NHẬN THÔNG TIN ===== */
+  var CFG={
+    appsScript:'https://script.google.com/macros/s/AKfycbwYPlUaTUkrmzovJE4gOxNPtwHXIAJ2IUqVxaNoKbU4S2AwqBkGZaeY3wbCZurBzldqig/exec',
+    formspree:'',
+    googleForm:'https://docs.google.com/forms/d/1XJph66AzZPlWHC6a5PQzt2CXDintIbU3iojASQw028o/formResponse',
+    gName:'entry.0000000001',
+    gEmail:'entry.0000000002',
+    gPhone:'entry.0000000003',
+    gProgram:'entry.0000000004',
+    gGoal:'entry.0000000005'
+  };
+  var els=[].slice.call(document.querySelectorAll(SEL));
+  var on=false;
+  function get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+  function put(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
+  var saved=get(KEY);
+  if(saved&&saved.length===els.length){els.forEach(function(e,i){e.innerHTML=saved[i]})}
+  var $=function(id){return document.getElementById(id)};
+  function setMode(v){
+    on=v;
+    document.body.classList.toggle('editing',on);
+    els.forEach(function(e){if(on){e.setAttribute('contenteditable','true')}else{e.removeAttribute('contenteditable')}});
+    $('bEdit').textContent=on?'✔ Thoát chỉnh sửa':'✏️ Chỉnh sửa nội dung';
+    $('bEdit').classList.toggle('on',on);
+    ['bTestGas','bSave','bReset','bDl'].forEach(function(id){$(id).hidden=!on});
+  }
+  document.addEventListener('click',function(ev){if(on&&ev.target.closest('a')){ev.preventDefault()}},true);
+  $('bEdit').onclick=function(){setMode(!on)};
+  $('bSave').onclick=function(){
+    var ok=put(KEY,els.map(function(e){return e.innerHTML}));
+    $('bSave').textContent=ok?'✔ Đã lưu':'Không lưu được';
+    setTimeout(function(){$('bSave').textContent='💾 Lưu'},1500);
+  };
+  $('bReset').onclick=function(){
+    if(confirm('Khôi phục toàn bộ nội dung và tài liệu về bản gốc?')){
+      try{localStorage.removeItem(KEY);localStorage.removeItem(RK)}catch(e){}
+      location.reload();
+    }
+  };
+  $('bDl').onclick=function(){
+    try{
+      var c=document.documentElement.cloneNode(true);
+      c.querySelector('body').classList.remove('editing');
+      [].forEach.call(c.querySelectorAll('.cbtn,#rp,#lp'),function(e){e.remove()});
+      [].forEach.call(c.querySelectorAll('.sel,.act'),function(e){e.classList.remove('sel');e.classList.remove('act')});
+      var rd=c.querySelector('#resdata');if(rd)rd.textContent=JSON.stringify(RES).replace(/</g,'\u003c');
+      [].forEach.call(c.querySelectorAll('[contenteditable]'),function(e){e.removeAttribute('contenteditable')});
+      var b=new Blob(['<!DOCTYPE html>' + String.fromCharCode(10) + c.outerHTML],{type:'text/html'});
+      var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='index.html';a.click();
+    }catch(e){alert('Không tải được từ trang này. Hãy mở file trên máy rồi thử lại.')}
+  };
+  $('send').onclick=async function(){
+    var n=$('fn').value.trim(),e=$('em').value.trim(),p=$('ph').value.trim(),pg=$('pg').value,gl=$('gl').value.trim(),m=$('msg');
+    if(!n){m.textContent='Vui lòng nhập họ và tên.';return}
+    if(!e||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){m.textContent='Vui lòng nhập địa chỉ Email hợp lệ.';return}
+    if(p&&!/^[0-9+\s().-]{8,15}$/.test(p)){m.textContent='Số điện thoại chưa đúng định dạng (hoặc để trống).';return}
+    var btn=$('send'),time=new Date().toLocaleString('vi-VN'),sent=false,wired=!!(CFG.appsScript||CFG.formspree||CFG.googleForm);
+    btn.disabled=true;m.textContent='Đang gửi...';
+    try{
+      if(CFG.appsScript){
+        await fetch(CFG.appsScript,{method:'POST',mode:'no-cors',body:new URLSearchParams({name:n,email:e,phone:p,program:pg,goal:gl})});
+        sent=true;
+      }else if(CFG.formspree){
+        var r=await fetch(CFG.formspree,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:n,email:e,phone:p,program:pg,goal:gl,time:time})});
+        sent=r.ok;
+      }else if(CFG.googleForm){
+        var fd=new URLSearchParams();fd.append(CFG.gName,n);fd.append(CFG.gEmail,e);fd.append(CFG.gPhone,p);fd.append(CFG.gProgram,pg);fd.append(CFG.gGoal,gl);
+        await fetch(CFG.googleForm,{method:'POST',mode:'no-cors',body:fd});
+        sent=true;
+      }
+    }catch(err){sent=false}
+    var l=get(LEADS)||[];l.push({name:n,email:e,phone:p,program:pg,goal:gl,time:time,sent:sent});put(LEADS,l);
+    btn.disabled=false;
+    if(!wired){m.textContent='Chưa kết nối email/Google Sheets nên thông tin mới chỉ lưu trên trình duyệt này.'}
+    else if(sent){m.textContent='Cảm ơn bạn! Chúng tôi sẽ liên hệ sớm.';$('fn').value='';$('em').value='';$('ph').value='';$('gl').value=''}
+    else{m.textContent='Gửi chưa thành công, vui lòng thử lại.'}
+  };
+
+  /* ===== Lộ trình: bấm từng cấp độ để xem chi tiết ===== */
+  var LV=[
+    {t:'A1 – Làm quen',g:'Giao tiếp được những câu rất đơn giản trong đời sống hằng ngày.',s:['Chào hỏi, giới thiệu bản thân','Bảng chữ cái, phát âm cơ bản, số đếm','Khoảng 500 từ vựng thông dụng']},
+    {t:'A2 – Cơ bản',g:'Trao đổi được về những chủ đề quen thuộc như gia đình, mua sắm, du lịch.',s:['Thì hiện tại, quá khứ, tương lai đơn giản','Nghe hiểu hội thoại ngắn, chậm','Viết tin nhắn, email ngắn']},
+    {t:'B1 – Trung cấp',g:'Tự tin giao tiếp trong hầu hết tình huống thường gặp và kể lại trải nghiệm.',s:['Nói liên tục 1–2 phút về một chủ đề','Đọc hiểu bài báo, bài viết đơn giản','Viết đoạn văn có bố cục rõ ràng']},
+    {t:'B2 – Trên trung cấp',g:'Giao tiếp trôi chảy, trình bày quan điểm và làm việc/học tập bằng tiếng Anh.',s:['Thảo luận, tranh luận về chủ đề rộng','Nghe hiểu bài giảng, phim, podcast','Viết bài luận, báo cáo mạch lạc']},
+    {t:'IELTS Foundation (3.5 – 5.0)',g:'Xây nền tảng ngữ pháp, từ vựng và làm quen cấu trúc bài thi IELTS.',s:['Làm quen 4 kỹ năng Listening – Reading – Writing – Speaking','Chiến thuật làm bài cơ bản','Thi thử đầu vào và đánh giá định kỳ']},
+    {t:'IELTS Advanced (6.0 – 7.5)',g:'Nâng band điểm với chiến thuật chuyên sâu và chấm chữa chi tiết.',s:['Writing Task 1 & 2, Speaking Part 1–3 chấm chữa chi tiết','Từ vựng học thuật, paraphrase, lập luận','Thi thử chuẩn quốc tế và lộ trình cá nhân hóa']}
+  ];
+  var bar=document.querySelector('.bar'),lvl=document.querySelector('.lvl');
+  if(bar&&lvl){
+    var spans=[].slice.call(bar.children),lp=document.createElement('div');
+    lp.id='lp';lp.hidden=true;lvl.appendChild(lp);
+    spans.forEach(function(sp,i){
+      var d=LV[i];if(!d)return;
+      sp.setAttribute('role','button');sp.tabIndex=0;
+      function open(){
+        if(on)return;
+        spans.forEach(function(x){x.classList.toggle('act',x===sp)});
+        lp.innerHTML='<div class="lpt">'+d.t+'</div><div>'+d.g+'</div><ul>'+d.s.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><a class="lpb" href="#contact">Nhận tư vấn lộ trình này</a>';
+        lp.hidden=false;
+      }
+      sp.addEventListener('click',open);
+      sp.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();open()}});
+    });
+  }
+
+  /* ===== Chương trình học: Tài liệu học tập & Bài tập trắc nghiệm tương tác ===== */
+  var RK='lingo-res-v2',RES={};
+  try{RES=JSON.parse(document.getElementById('resdata').textContent||'{}')||{}}catch(e){RES={}}
+  var rsv=get(RK);if(rsv&&typeof rsv==='object')RES=rsv;
+
+  var cards=[].slice.call(document.querySelectorAll('section .grid .card')),grid=document.querySelector('section .grid'),rp=null,cur=-1;
+  var ans={},checked={};
+
+  function icon(u){u=u.toLowerCase();return /youtu/.test(u)?'▶️':/\.pdf(\?|$)/.test(u)?'📄':/drive\.google|docs\.google|britishcouncil|cambridge|ielts/.test(u)?'📚':/\.(mp3|wav|m4a)(\?|$)/.test(u)?'🎧':'🔗'}
+  function mk(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e}
+  function getSlot(idx){
+    if(!RES[idx])RES[idx]={docs:[],quiz:[]};
+    if(Array.isArray(RES[idx]))RES[idx]={docs:RES[idx],quiz:[]};
+    RES[idx].docs=RES[idx].docs||[];
+    RES[idx].quiz=RES[idx].quiz||[];
+    return RES[idx];
+  }
+
+  function draw(){
+    cards.forEach(function(cd,i){
+      var slot=getSlot(i),total=slot.docs.length+slot.quiz.length;
+      cd._b.textContent='📂 Tài liệu & bài tập'+(total?' ('+total+')':'');
+      cd.classList.toggle('sel',i===cur);
+    });
+    if(cur<0){rp.hidden=true;return}
+    rp.hidden=false;rp.textContent='';
+    var slot=getSlot(cur);
+
+    rp.appendChild(mk('div','rt','📂 '+cards[cur].querySelector('h4').textContent+' – Tài liệu & Bài tập thực hành'));
+
+    /* 1. Phần Tài liệu học tập */
+    rp.appendChild(mk('div','subt','📖 Tài liệu học tập & Bài giảng'));
+    if(!slot.docs.length)rp.appendChild(mk('div','empty',on?'Chưa có tài liệu. Hãy thêm bên dưới.':'Tài liệu sẽ sớm được cập nhật.'));
+    slot.docs.forEach(function(r,j){
+      var row=mk('div','ri'),a=mk('a','',r.t);
+      a.href=r.u;a.target='_blank';a.rel='noopener noreferrer';
+      row.appendChild(mk('span','',icon(r.u)));row.appendChild(a);
+      if(on){
+        var x=mk('button','rx','✕');x.type='button';x.title='Xóa tài liệu';
+        x.onclick=function(){slot.docs.splice(j,1);put(RK,RES);draw()};
+        row.appendChild(x);
+      }
+      rp.appendChild(row);
+    });
+
+    if(on){
+      var add=mk('div','add'),n=mk('input'),u=mk('input'),b=mk('button','rb','+ Thêm tài liệu');
+      n.placeholder='Tên tài liệu / bài giảng';u.placeholder='Dán link (Google Drive, YouTube, PDF...)';b.type='button';
+      b.onclick=function(){
+        var tt=n.value.trim(),uu=u.value.trim();
+        if(!tt||!uu){alert('Hãy nhập tên và link.');return}
+        if(!/^https?:\/\//i.test(uu))uu='https://'+uu;
+        slot.docs.push({t:tt,u:uu});put(RK,RES);draw();
+      };
+      add.appendChild(n);add.appendChild(u);add.appendChild(b);rp.appendChild(add);
+    }
+
+    /* 2. Phần Bài tập trắc nghiệm tương tác */
+    rp.appendChild(mk('div','subt','✍️ Bài tập trắc nghiệm tương tác'));
+    if(!slot.quiz.length){
+      rp.appendChild(mk('div','empty','Chưa có bài tập cho cấp độ này.'));
+    }else{
+      ans[cur]=ans[cur]||{};
+      var isDone=!!checked[cur];
+      slot.quiz.forEach(function(item,qi){
+        var box=mk('div','qbox');
+        var qHead=mk('div','qq',item.q);
+        if(on){
+          var delQ=mk('button','rx','✕ Xóa câu');delQ.type='button';delQ.style.marginLeft='10px';
+          delQ.onclick=function(){slot.quiz.splice(qi,1);put(RK,RES);draw()};
+          qHead.appendChild(delQ);
+        }
+        box.appendChild(qHead);
+
+        var opts=mk('div','qopts');
+        item.o.forEach(function(optText,oi){
+          var ob=mk('button','qopt',String.fromCharCode(65+oi)+'. '+optText);
+          ob.type='button';
+          if(isDone){
+            if(oi===item.a)ob.classList.add('ok');
+            else if(ans[cur][qi]===oi)ob.classList.add('bad');
+          }else if(ans[cur][qi]===oi){
+            ob.classList.add('picked');
+          }
+          ob.onclick=function(){
+            if(isDone)return;
+            ans[cur][qi]=oi;draw();
+          };
+          opts.appendChild(ob);
+        });
+        box.appendChild(opts);
+
+        if(isDone&&item.e){
+          box.appendChild(mk('div','qexp','💡 Giải thích: '+item.e));
+        }
+        rp.appendChild(box);
+      });
+
+      var actBar=mk('div');actBar.style.marginTop='12px';
+      var chkBtn=mk('button','rb','✔ Chấm điểm bài tập');chkBtn.type='button';
+      chkBtn.onclick=function(){checked[cur]=true;draw()};
+      var rstBtn=mk('button','rb sec','↻ Làm lại');rstBtn.type='button';
+      rstBtn.onclick=function(){ans[cur]={};checked[cur]=false;draw()};
+      actBar.appendChild(chkBtn);actBar.appendChild(rstBtn);
+      rp.appendChild(actBar);
+
+      if(isDone){
+        var right=0;
+        slot.quiz.forEach(function(item,qi){if(ans[cur][qi]===item.a)right++});
+        rp.appendChild(mk('div','qscore','🎯 Kết quả của bạn: Đúng '+right+' / '+slot.quiz.length+' câu!'));
+      }
+    }
+
+    if(on){
+      var qadd=mk('div','qadd');
+      qadd.appendChild(mk('div','subt','➕ Thêm câu hỏi trắc nghiệm mới'));
+      var qIn=mk('input');qIn.placeholder='Nội dung câu hỏi (VD: 3. Từ nào có nghĩa là quyển sách?)';
+      qadd.appendChild(qIn);
+
+      var og=mk('div','qadd-grid');
+      var oA=mk('input');oA.placeholder='Đáp án A';
+      var oB=mk('input');oB.placeholder='Đáp án B';
+      var oC=mk('input');oC.placeholder='Đáp án C';
+      var oD=mk('input');oD.placeholder='Đáp án D';
+      og.appendChild(oA);og.appendChild(oB);og.appendChild(oC);og.appendChild(oD);
+      qadd.appendChild(og);
+
+      var eIn=mk('input');eIn.placeholder='Giải thích ngắn gọn sau khi chấm điểm (tùy chọn)';
+      qadd.appendChild(eIn);
+
+      var row=mk('div','qadd-row');
+      var sel=document.createElement('select');
+      ['Đáp án đúng: A','Đáp án đúng: B','Đáp án đúng: C','Đáp án đúng: D'].forEach(function(lbl,idx){
+        var opt=document.createElement('option');opt.value=idx;opt.textContent=lbl;sel.appendChild(opt);
+      });
+      var addQBtn=mk('button','rb','+ Thêm câu hỏi');addQBtn.type='button';
+      addQBtn.onclick=function(){
+        var qt=qIn.value.trim(),opts=[oA.value.trim(),oB.value.trim(),oC.value.trim(),oD.value.trim()];
+        if(!qt||opts.some(function(x){return !x})){alert('Vui lòng nhập đầy đủ câu hỏi và cả 4 đáp án A, B, C, D.');return}
+        slot.quiz.push({q:qt,o:opts,a:parseInt(sel.value,10),e:eIn.value.trim()});
+        put(RK,RES);draw();
+      };
+      row.appendChild(sel);row.appendChild(addQBtn);
+      qadd.appendChild(row);
+      rp.appendChild(qadd);
+
+      rp.appendChild(mk('div','hint','Mẹo: Sau khi chỉnh sửa, bấm ⬇ Tải file HTML ở góc dưới màn hình và tải đè lên host để học viên cùng thấy.'));
+    }
+  }
+
+  if(grid&&cards.length){
+    rp=mk('div');rp.id='rp';rp.hidden=true;grid.parentNode.appendChild(rp);
+    cards.forEach(function(cd,i){
+      var b=mk('button','cbtn');b.type='button';cd.appendChild(b);cd._b=b;
+      b.onclick=function(){cur=(cur===i&&!rp.hidden)?-1:i;draw()};
+    });
+    draw();
+    $('bEdit').addEventListener('click',function(){draw()});
+  }
+
+  /* ===== CHẾ ĐỘ ADMIN (?admin=1) & KIỂM TRA KẾT NỐI GOOGLE APPS SCRIPT ===== */
+  if(location.search.indexOf('admin=1')!==-1){
+    $('tb').hidden=false;
+  }
+  $('bTestGas').onclick=async function(){
+    if(!CFG.appsScript){alert('Chưa điền link appsScript trong biến CFG.');return}
+    var btn=$('bTestGas');btn.disabled=true;btn.textContent='⏳ Đang gửi thử...';
+    try{
+      await fetch(CFG.appsScript,{
+        method:'POST',
+        mode:'no-cors',
+        body:new URLSearchParams({name:'[TEST] Học viên kiểm tra',email:'test@example.com',phone:'0900000000',program:'General English A1–B2',goal:'Kiểm tra kết nối 5 cột dữ liệu'})
+      });
+      alert('Đã gửi dữ liệu thử tới Google Apps Script! Hãy mở Google Sheet của bạn kiểm tra xem có dòng "[TEST] Học viên kiểm tra" xuất hiện chưa nhé.');
+    }catch(err){
+      alert('Lỗi kết nối mạng hoặc link Apps Script không hợp lệ: '+err.message);
+    }
+    btn.disabled=false;btn.textContent='🔌 Test Google Sheet';
+  };
+})();
+</script>
+</body>
+</html>
